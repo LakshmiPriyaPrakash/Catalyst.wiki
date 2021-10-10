@@ -18,6 +18,7 @@ Database Schema for the Catalyst project.
 | id          | int       | not null, primary key |
 | authorId    | int       | not null, foreign key |
 | title       | varchar   | not null              |
+| subtitle    | varchar   |                       |
 | imageUrl    | varchar   |                       |
 | body        | text      | not null              |
 | createdAt   | timestamp | not null              |
