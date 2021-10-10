@@ -28,10 +28,7 @@ Stories are displayed on the Home page and the User's dashboard.
   * Read the comments of the story
 
 * The logged in author of a story can:
-  * Read the comments of the story
-  * write any number of comments
-  * edit their comments
-  * delete their comments
+  * perform all comment operations available to a logged in user
   * delete another user's comments on their story
  
 
