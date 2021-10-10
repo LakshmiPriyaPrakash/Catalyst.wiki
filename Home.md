@@ -1,6 +1,6 @@
 **Welcome to the Catalyst wiki!**
 
-Catalyst, a Medium clone, is a website dedicated to stories on sustainability, minimalism, green-living and all the small, steady lifestyle choices we can make to change the world for the better.
+Catalyst, a Medium clone, is a website dedicated to stories on sustainability, minimalism, green-living, and all the lifestyle choices we can make to change the world for the better.
 
 The Catalyst wiki has the following pages:
 
