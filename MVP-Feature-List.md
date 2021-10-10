@@ -44,14 +44,3 @@ Stories are displayed on the Home page and the User's dashboard.
 * Logged in users can:
   * Follow an author/user
   * Unfollow an author/user
-
-
-## 6. Production README
-* Brief explanation of what the app is and does
-* How to start development environment
-* Technologies used
-* Link to live site
-* Link to Wiki docs
-* Discussion of two features that show off my technical skills
-* Discussion of challenges faced and the way I solved them
-* Code snippets to highlight the best code
