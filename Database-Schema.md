@@ -1,5 +1,9 @@
 Database Schema for the Catalyst project.
 
+## Schema snapshot
+
+![](https://res.cloudinary.com/lpriya/image/upload/v1633857269/Catalyst/Catalyst_Database_schema_qxvumr.png)
+
 ## Users
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
