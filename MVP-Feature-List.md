@@ -1,6 +1,6 @@
 Catalyst, a Medium clone, is a website dedicated to stories on sustainability, minimalism, green-living, and all the lifestyle choices we can make to change the world for the better.
 
-## 1. Sign up, log in, log out, and guest/demo login
+## 1. Sign up, log in, log out, and demo user login
 * Users can sign up, log in, and log out.
 * Users can use a demo user log in to try the features of the site.
 * Logged out users can see stories on the home page.
