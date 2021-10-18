@@ -2,7 +2,7 @@ Database Schema for the Catalyst project.
 
 ## Schema snapshot
 
-![](https://res.cloudinary.com/lpriya/image/upload/v1633857269/Catalyst/Catalyst_Database_schema_qxvumr.png)
+![](https://res.cloudinary.com/lpriya/image/upload/v1634534777/Catalyst/Catalyst_Database_schema2_ng1pq1.png)
 
 ## Users
 | column name    | data type | details               |
@@ -22,8 +22,8 @@ Database Schema for the Catalyst project.
 | id          | int       | not null, primary key |
 | authorId    | int       | not null, foreign key |
 | title       | varchar   | not null              |
-| subtitle    | varchar   |                       |
-| imageUrl    | varchar   |                       |
+| subtitle    | varchar   | not null              |
+| imageUrl    | varchar   | not null              |
 | body        | text      | not null              |
 | createdAt   | timestamp | not null              |
 | updatedAt   | timestamp | not null              |
@@ -43,27 +43,3 @@ Database Schema for the Catalyst project.
 
 * `userId` references `Users` table
 * `storyId` references `Stories` table
-
-## Likes
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | int       | not null, primary key |
-| userId      | int       | not null, foreign key |
-| storyId     | int       | not null, foreign key |
-| createdAt   | timestamp | not null              |
-| updatedAt   | timestamp | not null              |
-
-* `userId` references `Users` table
-* `storyId` references `Stories` table
-
-## Follows
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | int       | not null, primary key |
-| userId      | int       | not null, foreign key |
-| followerId  | int       | not null, foreign key |
-| createdAt   | timestamp | not null              |
-| updatedAt   | timestamp | not null              |
-
-* `userId` references `Users` table
-* `followerId` references `Users` table
