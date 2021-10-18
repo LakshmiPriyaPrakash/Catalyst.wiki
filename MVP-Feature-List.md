@@ -30,14 +30,3 @@ Stories are displayed on the Home page and the User's dashboard.
 * The logged in author of a story can:
   * perform all comment operations available to a logged in user
   * delete another user's comments on their story
- 
-
-## 4. Likes
-* On any story, logged in users can:
-  * Like the story
-  * Remove their Like from the story
-
-## 5. Follow
-* Logged in users can:
-  * Follow an author/user
-  * Unfollow an author/user
