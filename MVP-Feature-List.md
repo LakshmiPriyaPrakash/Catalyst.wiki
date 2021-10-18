@@ -10,18 +10,18 @@ Catalyst, a Medium clone, is a website dedicated to stories on sustainability, m
 Stories are displayed on the Home page and the User's dashboard.
 * Logged in users can 
   * Read the stories they created and those created by other users
-  * write new stories
-  * edit the stories they wrote
-  * delete the stories they wrote
+  * Write new stories
+  * Edit the stories they wrote
+  * Delete the stories they wrote
 * Logged out users can:
   * Read stories written by other users
 
 ## 3. Comments
 * On any story, logged in users can:
   * Read the comments of the story
-  * write any number of comments
-  * edit their comments
-  * delete their comments
+  * Write any number of comments
+  * Edit their comments
+  * Delete their comments
 
 * On any story, logged out users can:
   * Read the comments of the story
